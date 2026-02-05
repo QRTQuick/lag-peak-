@@ -1,0 +1,98 @@
+2026-02-05T10:03:13.321424Z main router listening on 127.0.0.1:5000
+2026-02-05T10:03:13.344624Z spawning module1: C:\Users\DELL\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\python.exe E:\code base\lag-peak-\module1.py --name module1 --port 6001
+2026-02-05T10:03:13.407371Z spawning module2: C:\Users\DELL\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\python.exe E:\code base\lag-peak-\module2.py --name module2 --port 6002
+2026-02-05T10:03:13.477639Z spawning module3: C:\Users\DELL\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\python.exe E:\code base\lag-peak-\module3.py --name module3 --port 6003
+2026-02-05T10:03:13.578582Z spawning module4: C:\Users\DELL\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\python.exe E:\code base\lag-peak-\module4.py --name module4 --port 6004
+2026-02-05T10:03:13.651443Z spawning module5: C:\Users\DELL\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\python.exe E:\code base\lag-peak-\module5.py --name module5 --port 6005
+2026-02-05T10:03:13.756009Z spawning module6: C:\Users\DELL\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\python.exe E:\code base\lag-peak-\module6.py --name module6 --port 6006
+2026-02-05T10:03:13.859399Z spawned modules
+2026-02-05T10:03:18.960279Z registered module1 at 127.0.0.1:6001
+2026-02-05T10:03:19.013041Z registered module2 at 127.0.0.1:6002
+2026-02-05T10:03:19.211119Z registered module3 at 127.0.0.1:6003
+2026-02-05T10:03:19.227821Z registered module4 at 127.0.0.1:6004
+2026-02-05T10:03:19.393118Z registered module5 at 127.0.0.1:6005
+2026-02-05T10:03:19.409996Z registered module6 at 127.0.0.1:6006
+2026-02-05T10:03:24.493207Z registered module1 at 127.0.0.1:6001
+2026-02-05T10:03:24.543298Z registered module2 at 127.0.0.1:6002
+2026-02-05T10:03:24.724528Z registered module3 at 127.0.0.1:6003
+2026-02-05T10:03:24.745176Z registered module4 at 127.0.0.1:6004
+2026-02-05T10:03:24.910353Z registered module5 at 127.0.0.1:6005
+2026-02-05T10:03:24.930633Z registered module6 at 127.0.0.1:6006
+2026-02-05T10:03:29.996730Z registered module1 at 127.0.0.1:6001
+2026-02-05T10:03:30.046800Z registered module2 at 127.0.0.1:6002
+2026-02-05T10:03:30.249557Z registered module3 at 127.0.0.1:6003
+2026-02-05T10:03:30.275891Z registered module4 at 127.0.0.1:6004
+2026-02-05T10:03:30.422470Z registered module5 at 127.0.0.1:6005
+2026-02-05T10:03:30.450234Z registered module6 at 127.0.0.1:6006
+2026-02-05T10:03:35.516160Z registered module1 at 127.0.0.1:6001
+2026-02-05T10:03:35.548343Z registered module2 at 127.0.0.1:6002
+2026-02-05T10:03:35.765674Z registered module3 at 127.0.0.1:6003
+2026-02-05T10:03:35.781473Z registered module4 at 127.0.0.1:6004
+2026-02-05T10:03:35.960747Z registered module5 at 127.0.0.1:6005
+2026-02-05T10:03:35.961979Z registered module6 at 127.0.0.1:6006
+2026-02-05T10:03:41.026700Z registered module1 at 127.0.0.1:6001
+2026-02-05T10:03:41.064360Z registered module2 at 127.0.0.1:6002
+2026-02-05T10:03:41.278052Z registered module3 at 127.0.0.1:6003
+2026-02-05T10:03:41.295169Z registered module4 at 127.0.0.1:6004
+2026-02-05T10:03:41.476559Z registered module6 at 127.0.0.1:6006
+2026-02-05T10:03:41.476700Z registered module5 at 127.0.0.1:6005
+2026-02-05T10:03:46.544512Z registered module1 at 127.0.0.1:6001
+2026-02-05T10:03:46.593519Z registered module2 at 127.0.0.1:6002
+2026-02-05T10:03:46.803315Z registered module3 at 127.0.0.1:6003
+2026-02-05T10:03:46.819594Z registered module4 at 127.0.0.1:6004
+2026-02-05T10:03:46.978065Z registered module6 at 127.0.0.1:6006
+2026-02-05T10:03:46.996254Z registered module5 at 127.0.0.1:6005
+2026-02-05T10:03:52.054906Z registered module1 at 127.0.0.1:6001
+2026-02-05T10:03:52.095041Z registered module2 at 127.0.0.1:6002
+2026-02-05T10:03:52.328470Z registered module4 at 127.0.0.1:6004
+2026-02-05T10:03:52.343799Z registered module3 at 127.0.0.1:6003
+2026-02-05T10:03:52.504045Z registered module6 at 127.0.0.1:6006
+2026-02-05T10:03:52.524161Z registered module5 at 127.0.0.1:6005
+2026-02-05T10:03:57.593679Z registered module1 at 127.0.0.1:6001
+2026-02-05T10:03:57.610001Z registered module2 at 127.0.0.1:6002
+2026-02-05T10:03:57.854759Z registered module4 at 127.0.0.1:6004
+2026-02-05T10:03:57.863052Z registered module3 at 127.0.0.1:6003
+2026-02-05T10:03:58.025471Z registered module6 at 127.0.0.1:6006
+2026-02-05T10:03:58.041799Z registered module5 at 127.0.0.1:6005
+2026-02-05T10:04:03.104535Z registered module1 at 127.0.0.1:6001
+2026-02-05T10:04:03.122553Z registered module2 at 127.0.0.1:6002
+2026-02-05T10:04:03.365799Z registered module4 at 127.0.0.1:6004
+2026-02-05T10:04:03.382633Z registered module3 at 127.0.0.1:6003
+2026-02-05T10:04:03.553676Z registered module5 at 127.0.0.1:6005
+2026-02-05T10:04:03.553808Z registered module6 at 127.0.0.1:6006
+2026-02-05T10:04:08.605245Z registered module1 at 127.0.0.1:6001
+2026-02-05T10:04:08.648062Z registered module2 at 127.0.0.1:6002
+2026-02-05T10:04:08.881127Z registered module4 at 127.0.0.1:6004
+2026-02-05T10:04:08.905021Z registered module3 at 127.0.0.1:6003
+2026-02-05T10:04:09.077103Z registered module6 at 127.0.0.1:6006
+2026-02-05T10:04:09.077212Z registered module5 at 127.0.0.1:6005
+2026-02-05T10:05:07.246059Z route: module6 -> module4: Hello
+2026-02-05T10:05:07.572744Z forwarded message to module4
+2026-02-05T10:05:45.462109Z route: module1 -> module6: hi
+2026-02-05T10:05:45.518009Z forwarded message to module6
+2026-02-05T10:06:09.643920Z shutting down main server (KeyboardInterrupt)
+2026-02-05T10:06:25.502507Z main router listening on 127.0.0.1:5000
+2026-02-05T10:06:31.113141Z registered module1 at 127.0.0.1:6001
+2026-02-05T10:06:36.129146Z registered module2 at 127.0.0.1:6002
+2026-02-05T10:06:41.129371Z route: module1 -> module2: Hello from demo (m1->m2)
+2026-02-05T10:06:41.184471Z forwarded message to module2
+2026-02-05T10:16:14.230572Z main router listening on 127.0.0.1:5000
+2026-02-05T10:16:30.972462Z registered module1 at 127.0.0.1:6001
+2026-02-05T10:16:36.388020Z registered module1 at 127.0.0.1:6001
+2026-02-05T10:16:41.790639Z registered module1 at 127.0.0.1:6001
+2026-02-05T10:16:44.757645Z route: module1 -> module 6: hi
+2026-02-05T10:16:44.812517Z stored pending for module 6
+2026-02-05T10:16:47.224182Z registered module1 at 127.0.0.1:6001
+2026-02-05T10:16:52.639375Z registered module1 at 127.0.0.1:6001
+2026-02-05T10:16:58.040566Z registered module1 at 127.0.0.1:6001
+2026-02-05T10:17:03.457639Z registered module1 at 127.0.0.1:6001
+2026-02-05T10:17:06.562926Z route: module1 -> module 6: how are u
+2026-02-05T10:17:06.616076Z stored pending for module 6
+2026-02-05T10:17:08.871387Z registered module1 at 127.0.0.1:6001
+2026-02-05T10:17:22.557998Z registered module2 at 127.0.0.1:6002
+2026-02-05T10:17:27.973931Z registered module2 at 127.0.0.1:6002
+2026-02-05T10:17:32.226045Z route: module2 -> module1: hi
+2026-02-05T10:17:33.389171Z registered module2 at 127.0.0.1:6002
+2026-02-05T10:17:34.259113Z failed to forward to module1: [WinError 10061] No connection could be made because the target machine actively refused it
+2026-02-05T10:17:35.518407Z error handling client: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-02-05T10:17:48.875147Z stop_event set, shutting down main server

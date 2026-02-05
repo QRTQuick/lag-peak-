@@ -1,0 +1,2 @@
+2026-02-05T10:06:41.147843Z {"type": "message", "from": "module1", "to": "module2", "payload": "Hello from demo (m1->m2)", "timestamp": "2026-02-05T10:06:36.129224Z"}
+2026-02-05T10:06:41.147015Z {"type": "message", "from": "module1", "to": "module2", "payload": "Hello from demo (m1->m2)", "timestamp": "2026-02-05T10:06:36.129224Z"}
